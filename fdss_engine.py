@@ -17,7 +17,8 @@ def defuzzify_centroid(x_domain, mfx):
         return 0.0
     return num / den
 
-def hitung_fdss_sejati(row, cfg):
+def load_rules, evaluate_applicant
+(row, cfg):
     gagal_mutlak = False
     alasan_gugur = []
     detail = {}
